@@ -10,7 +10,9 @@ master環境URL：[https://master.dt678zee5ktsj.amplifyapp.com/](https://master.
 
 ## 技術スタック
 - React
+  - [フロントエンド詳細](https://github.com/freelance-jak/koresuru/wiki/%E3%83%95%E3%83%AD%E3%83%B3%E3%83%88%E3%82%A8%E3%83%B3%E3%83%89%E8%A9%B3%E7%B4%B0)
 - AWS Amplify
+  - [Amplify詳細](https://github.com/freelance-jak/koresuru/wiki/Amplify%E8%A9%B3%E7%B4%B0)
 
 ## 開発ルール
 ### Git関連
@@ -25,3 +27,9 @@ master環境URL：[https://master.dt678zee5ktsj.amplifyapp.com/](https://master.
 - 作業担当者はApprove後、ブランチのマージが可能になるので自分でマージをする
 
 ## メモ
+### フロントエンド
+- [AmplifyでのReactの組み方３パターン](https://bagelee.com/programming/step-by-step-aws-amplify-graphql-api/)
+- [Tweet Web Intentを使ったツイートボタンの作り方](https://blog.ikunaga.net/entry/twitter-com-intent-tweet/)
+- [GraphQL code-generator](https://github.com/dotansimha/graphql-code-generator)
+
+### AWS Amplify
