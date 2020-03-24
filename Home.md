@@ -30,5 +30,6 @@ master環境URL：[https://master.dt678zee5ktsj.amplifyapp.com/](https://master.
 - [AmplifyでのReactの組み方３パターン](https://bagelee.com/programming/step-by-step-aws-amplify-graphql-api/)
 - [Tweet Web Intentを使ったツイートボタンの作り方](https://blog.ikunaga.net/entry/twitter-com-intent-tweet/)
 - [GraphQL code-generator](https://github.com/dotansimha/graphql-code-generator)
+- [appsyncを使ったServerlessアーキテクチャ](https://d1.awsstatic.com/webinars/jp/pdf/services/appsync_serverless_tsukagoshi.pdf)
 
 ### AWS Amplify
