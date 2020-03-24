@@ -1,6 +1,7 @@
 ## Amplify概要
-
-
+- Amplify CLI
+- Amplify Framework
+- Amplify Console
 
 ## 環境構築
 下記をローカル環境にインストール
