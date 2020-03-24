@@ -24,10 +24,10 @@ aws-cli/2.0.0 Python/3.7.4 Darwin/18.7.0 botocore/2.0.0
 https://aws-amplify.github.io/docs/
 
 ## 参考記事
-React + AppSync + DynamoDB
-この記事に書いてある内容でだいたいいけます
+React + AppSync + DynamoDB  
+この記事に書いてある内容でだいたいいけます  
 [【爆速】React+Amplify+AppSyncでリアルタイム掲示板アプリを15分で作り上げる　〜これが最高のDeveloper Experienceだ〜](https://qiita.com/G-awa/items/a5b2cc7017b1eceeb002)
 
-フロントのデプロイ
-https://aws.amazon.com/jp/getting-started/tutorials/deploy-react-app-cicd-amplify/
+フロントのデプロイ  
+https://aws.amazon.com/jp/getting-started/tutorials/deploy-react-app-cicd-amplify/  
 https://dev.classmethod.jp/articles/amplify-react-cicd-tutorial/
