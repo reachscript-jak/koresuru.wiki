@@ -33,3 +33,4 @@ master環境URL：[https://master.dt678zee5ktsj.amplifyapp.com/](https://master.
 - [appsyncを使ったServerlessアーキテクチャ](https://d1.awsstatic.com/webinars/jp/pdf/services/appsync_serverless_tsukagoshi.pdf)
 
 ### AWS Amplify
+- [DynamoDBにテーブルを作成する](https://dev.classmethod.jp/articles/serverless-first-dynamodb/)
