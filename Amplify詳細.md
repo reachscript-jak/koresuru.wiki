@@ -16,11 +16,14 @@ sudo installer -pkg ./AWSCLIV2.pkg -target /
 `  
 インストール確認  
 `
-$ which aws  
+$ which aws  `  
+`
 /usr/local/bin/aws   
 `  
 `
-$ aws --version  
+$ aws --version
+`  
+`
 aws-cli/2.0.0 Python/3.7.4 Darwin/18.7.0 botocore/2.0.0  
 `
 #### Amplify CLI
