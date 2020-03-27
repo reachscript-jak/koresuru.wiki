@@ -18,6 +18,8 @@ sudo installer -pkg ./AWSCLIV2.pkg -target /
 `
 $ which aws  
 /usr/local/bin/aws   
+`
+`
 $ aws --version  
 aws-cli/2.0.0 Python/3.7.4 Darwin/18.7.0 botocore/2.0.0  
 `
