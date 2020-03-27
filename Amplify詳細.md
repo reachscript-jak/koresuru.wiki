@@ -31,7 +31,7 @@ aws-cli/2.0.0 Python/3.7.4 Darwin/18.7.0 botocore/2.0.0
 
 ## 構築手順
 基本的にリソースの作成〜CI/CDを含めたデプロイ、ホスティングまでここに書いてある方法でやろうと思ってます
-- [React + Amplify + AppSync + DynamoDB でサーバレスなWebアプリを作成する公式チュートリアルをやってみた](https://dev.classmethod.jp/articles/react-amplify-appsync-dynamodb-tutorial/)
+[React + Amplify + AppSync + DynamoDB でサーバレスなWebアプリを作成する公式チュートリアルをやってみた](https://dev.classmethod.jp/articles/react-amplify-appsync-dynamodb-tutorial/)
 
 ### 参考記事
 - [【爆速】React+Amplify+AppSyncでリアルタイム掲示板アプリを15分で作り上げる　〜これが最高のDeveloper Experienceだ〜](https://qiita.com/G-awa/items/a5b2cc7017b1eceeb002)
