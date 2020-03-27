@@ -30,7 +30,7 @@ aws-cli/2.0.0 Python/3.7.4 Darwin/18.7.0 botocore/2.0.0
 [Amplify CLI をインストールしてユーザーを設定する手順](https://dev.classmethod.jp/articles/aws-cli-install/)
 
 ## 構築手順
-基本的にリソースの作成〜CI/CDを含めたデプロイ、ホスティングまでここに書いてある方法でやろうと思ってます
+基本的にリソースの作成〜CI/CDを含めたデプロイ、ホスティングまでここに書いてある方法でやろうと思ってます  
 [React + Amplify + AppSync + DynamoDB でサーバレスなWebアプリを作成する公式チュートリアルをやってみた](https://dev.classmethod.jp/articles/react-amplify-appsync-dynamodb-tutorial/)
 
 ### 参考記事
